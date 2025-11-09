@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typescript Exercise - Data Store Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="header-title">Data Store Manager</h1>
+    </header>
+    <main class="main">
+      <section class="store-section">
+        <h2>User Store</h2>
+
+        <div class="table-container">
+          <h3>User List</h3>
+          <table id="userTable">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Active</th>
+              </tr>
+            </thead>
+            <tbody id="userTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="forms-container">
+          <div class="form-group">
+            <h3>Add User</h3>
+            <form id="addUserForm">
+              <input type="text" id="addUserName" placeholder="Name" required />
+              <input type="number" id="addUserAge" placeholder="Age" required />
+              <label>
+                <input type="checkbox" id="addUserActive" />
+                Active
+              </label>
+              <button type="submit">Add User</button>
+            </form>
+          </div>
+
+          <div class="form-group">
+            <h3>Update User</h3>
+            <form id="updateUserForm">
+              <input
+                type="number"
+                id="updateUserId"
+                placeholder="User ID"
+                required
+              />
+              <input type="text" id="updateUserName" placeholder="New Name" />
+              <input type="number" id="updateUserAge" placeholder="New Age" />
+              <label>
+                <input type="checkbox" id="updateUserActive" />
+                Active
+              </label>
+              <button type="submit">Update User</button>
+            </form>
+          </div>
+
+          <div class="form-group">
+            <h3>Get User</h3>
+            <form id="getUserForm">
+              <input
+                type="number"
+                id="getUserId"
+                placeholder="User ID"
+                required
+              />
+              <button type="submit">Get User</button>
+            </form>
+            <div id="userResult" class="result"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="store-section">
+        <h2>Product Store</h2>
+
+        <div class="table-container">
+          <h3>Product List</h3>
+          <table id="productTable">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody id="productTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="forms-container">
+          <div class="form-group">
+            <h3>Add Product</h3>
+            <form id="addProductForm">
+              <input
+                type="text"
+                id="addProductName"
+                placeholder="Name"
+                required
+              />
+              <input
+                type="number"
+                id="addProductPrice"
+                placeholder="Price"
+                step="0.01"
+                required
+              />
+              <button type="submit">Add Product</button>
+            </form>
+          </div>
+
+          <div class="form-group">
+            <h3>Update Product</h3>
+            <form id="updateProductForm">
+              <input
+                type="number"
+                id="updateProductId"
+                placeholder="Product ID"
+                required
+              />
+              <input
+                type="text"
+                id="updateProductName"
+                placeholder="New Name"
+              />
+              <input
+                type="number"
+                id="updateProductPrice"
+                placeholder="New Price"
+                step="0.01"
+              />
+              <button type="submit">Update Product</button>
+            </form>
+          </div>
+
+          <div class="form-group">
+            <h3>Get Product</h3>
+            <form id="getProductForm">
+              <input
+                type="number"
+                id="getProductId"
+                placeholder="Product ID"
+                required
+              />
+              <button type="submit">Get Product</button>
+            </form>
+            <div id="productResult" class="result"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p class="footer-p">&copy; 2025 Data Store Manager</p>
+    </footer>
+    <script src="dist/main.js"></script>
+  </body>
+</html>
